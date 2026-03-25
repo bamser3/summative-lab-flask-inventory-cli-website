@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Inventory</h2>
+<table border="1">
+    <tr>
+        <th>ID</th><th>Name</th><th>Brand</th><th>Price</th><th>Stock</th>
+    </tr>
+    {% for item in inventory %}
+    <tr>
+        <td>{{ item.id }}</td>
+        <td>{{ item.product_name }}</td>
+        <td>{{ item.brand }}</td>
+        <td>{{ item.price }}</td>
+        <td>{{ item.stock }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
